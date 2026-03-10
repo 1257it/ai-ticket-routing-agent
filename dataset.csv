@@ -1,0 +1,36 @@
+title,description,category
+Server down,Server not responding,Infrastructure
+Server reboot,System needs restart,Infrastructure
+Disk full,Storage full error,Infrastructure
+CPU high,High CPU usage,Infrastructure
+Memory issue,RAM full error,Infrastructure
+
+Login issue,User cannot login,Access
+Permission denied,Access not given,Access
+Account locked,User account locked,Access
+Password reset,Need password reset,Access
+Role issue,User role missing,Access
+
+DB error,Database connection failed,Database
+Query error,SQL query failed,Database
+DB slow,Database performance slow,Database
+Table missing,Table not found,Database
+Connection timeout,DB timeout error,Database
+
+Internet slow,Network issue,Network
+Network cable issue,Network not working,Network
+WiFi problem,Wireless not working,Network
+Packet loss,Network unstable,Network
+Router down,Router not responding,Network
+
+App crash,Application stopped,Application
+App error,Application exception,Application
+UI bug,Screen not loading,Application
+API error,API not working,Application
+Service stopped,App service down,Application
+
+Firewall error,Security blocked,Security
+Unauthorized access,Security alert,Security
+Virus detected,Malware found,Security
+Port blocked,Firewall blocking,Security
+Login attack,Multiple login attempts,Security
